@@ -11,6 +11,18 @@ economic inequality and further replenished the college education opportunities 
 
 # Project Pipeline
 
+## Model
+TBD, but we can get some idea from the [previous literature](https://github.com/wooyongp/shale-gas-education/wiki/1-Literature-Review), but at the same time, could we use spatial models?
+
+## Empirical ML methods
+
+1. Staggered DiDs
+
+   Callaway and Sant'Anna(2021) and Sun and Abraham(2021) can be used as a baseline. Key benefits of these two approaches are how they deal with covariates and how we apply them to repeated cross-section data like the ACS, but the DID-based models may be prone to misspecification (Athey and Imbens, 2006). Thus, we also aggregate the ACS to construct a county or a PUMA-level panel data and implement matrix completion.
+
+2. Heterogeneity of the Treatment Effect
+
+   The TE of the shale gas boom may differ across different classes and types of households. One way to analyze this is to have a pre-specified set of hypotheses and test the heterogeneity of the TEs across the pre-specified groups. However, this approach has known issues of the researcher searching over all possible partitions until a detectable HTE has been found. Therefore, we might want an ML-based meta learner approach that resembles Athey and Wager(JASA, 2018), but one that works with panel data. To this end, I am first relying on the longbet approach from [Wang et al.(arXiv, 2024)](https://arxiv.org/abs/2406.02530)
 
 
 # Next Steps
