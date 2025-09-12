@@ -22,7 +22,7 @@ TBD, but we can get some idea from the [previous literature](https://github.com/
 
 2. Treatment Effect Heterogeneity
 
-   The treatment effect of the shale gas boom may vary across different classes and household types. One approach is to pre-specify a set of hypotheses and test for heterogeneity across these predefined groups. Yet this strategy has a well-known drawback: researchers may search over many possible partitions until a detectable heterogeneous treatment effect emerges. To mitigate this, we consider an ML-based meta-learner approach in the spirit of Athey and Wager (JASA, 2018), but tailored to panel data. In particular, we begin by relying on the longbet approach proposed by [Wang et al. (arXiv, 2024)](https://arxiv.org/abs/2406.02530).
+   The treatment effect of the shale gas boom may vary across different classes and household types. One approach is to pre-specify a set of hypotheses and test for heterogeneity across these predefined groups. Yet this strategy has a well-known drawback: researchers may search over many possible partitions until a detectable heterogeneous treatment effect emerges. To mitigate this, we consider an ML-based meta-learner approach in the spirit of Athey and Wager (JASA, 2018), but tailored to panel data. In particular, we begin by relying on the longbet approach proposed by [Wang et al. (arXiv, 2024)](https://arxiv.org/abs/2406.02530). – Also, we need to make Romano-Wolf correction when using this.
 
 # Next Steps
 
