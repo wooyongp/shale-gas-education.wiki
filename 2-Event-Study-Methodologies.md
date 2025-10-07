@@ -18,7 +18,7 @@
 
 # Covariates
 
-For now, we only have PUMA-level covariates defined in 2010:
+For now, we only have state-level covariates defined in 2010:
    <details><summary>list</summary>
 
     - race composition
@@ -26,6 +26,7 @@ For now, we only have PUMA-level covariates defined in 2010:
     - share of college-educated population(at least some)
     - employment rate
     - industry concentration(HHI index)
+    - female ratio
     - share of married people
     - average income
     - average school years
