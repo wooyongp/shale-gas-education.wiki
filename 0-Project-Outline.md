@@ -1,7 +1,7 @@
 # Introduction
 
 This project started as a final team project for the undergraduate Causal Inference course(STA4118) at Yonsei University in May 2025.
-All results thus far have been produced by [Wooyong Park](wooyongp.github.io) together with the previous team members, Dohyun Choi and Kyungho Kim.
+All results thus far have been produced by [Wooyong Park](wooyongp.github.io) with previous team members, Dohyun Choi and Kyungho Kim.
 
 
 # Abstract
