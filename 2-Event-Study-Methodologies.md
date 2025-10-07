@@ -20,7 +20,8 @@
 
 For now, we only have PUMA-level covariates defined in 2010:
    <details><summary>list</summary>
-race composition, average age, share of college-educated population(at least some), employment rate, industry concentration(HHI index), share of married people, average income, average school years, total population
+    - race composition
+    - average age `share of college-educated population(at least some)`, employment rate, industry concentration(HHI index), share of married people, average income, average school years, total population
 </details>
 
 
